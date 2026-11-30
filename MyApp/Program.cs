@@ -10,6 +10,6 @@ class Program
 
     static void GreetUser(string name)
     {
-        Console.WriteLine($"Вітаю, {name}!");
+        Console.WriteLine($"Привіт, {name}!");
     }
 }
